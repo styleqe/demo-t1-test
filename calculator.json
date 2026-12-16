@@ -1,0 +1,170 @@
+{
+  "company": {
+    "name": "Легенда Урала",
+    "phone": "+7 (908) 577-27-97",
+    "logo": "./images/logo.png"
+  },
+  "product": {
+    "name": "Чан «Таганай»",
+    "specs": ["4-6 человек", "1400 л", "2000x970 мм"]
+  },
+  "note": "Тестовая версия",
+  "pageUrl": "https://styleqe.github.io/demo-t1-test/",
+  "groups": [
+    {
+      "id": "steel",
+      "title": "Сталь чаши",
+      "type": "one",
+      "options": [
+        {
+          "id": "430",
+          "title": "AISI 430",
+          "text": "Техническая нержавеющая сталь",
+          "line": "Чан «Таганай», сталь AISI 430",
+          "price": 85000,
+          "from": true,
+          "draw": { "steel": "430" }
+        },
+        {
+          "id": "304",
+          "title": "AISI 304",
+          "text": "Пищевая нержавеющая сталь",
+          "line": "Чан «Таганай», сталь AISI 304",
+          "price": 105000,
+          "from": true,
+          "draw": { "steel": "304" }
+        },
+        {
+          "id": "st3",
+          "title": "Чёрная сталь СТ-3",
+          "line": "Чан «Таганай», чёрная сталь СТ-3",
+          "price": 50000,
+          "draw": { "steel": "st3" }
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "title": "Основание",
+      "type": "one",
+      "options": [
+        {
+          "id": "wind",
+          "title": "Подставка с ветрозащитой и дном",
+          "price": 25500,
+          "photos": [
+            { "file": "podstavka-1", "alt": "Подставка с ветрозащитой, дверца закрыта" },
+            { "file": "podstavka-2", "alt": "Подставка с ветрозащитой, дверца открыта, видно дно" }
+          ],
+          "draw": { "base": "wind" }
+        },
+        {
+          "id": "stove",
+          "title": "Стационарная печь",
+          "text": "Внутри колосники, зола падает в выдвижной зольник",
+          "price": 41000,
+          "photos": [
+            { "file": "pech-4", "alt": "Стационарная печь: дверца открыта, зольник выдвинут" },
+            { "file": "pech-1", "alt": "Стационарная печь спереди, сбоку кран слива" },
+            { "file": "pech-2", "alt": "Колосники внутри печи" },
+            { "file": "pech-3", "alt": "Дверца с отверстиями для воздуха и выдвинутый зольник" }
+          ],
+          "draw": { "base": "stove" }
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Отделка",
+      "type": "one",
+      "options": [
+        {
+          "id": "standard",
+          "title": "Стандарт",
+          "text": "Между бортом и сиденьями видна сталь чаши",
+          "line": "Отделка «Стандарт»",
+          "price": 21000,
+          "photos": [{ "file": "standart", "alt": "Отделка «Стандарт»: между досками борта и сиденьями видна нержавейка" }],
+          "draw": { "finish": "standard" }
+        },
+        {
+          "id": "comfort",
+          "title": "Комфорт",
+          "text": "Стенки закрыты деревом",
+          "line": "Отделка «Комфорт»",
+          "price": 29000,
+          "photos": [{ "file": "stenki-derevo", "alt": "Отделка «Комфорт»: стенки закрыты деревом" }],
+          "draw": { "finish": "comfort" }
+        }
+      ]
+    },
+    {
+      "id": "ladder",
+      "title": "Лестница",
+      "type": "one",
+      "none": "Без лестницы",
+      "options": [
+        {
+          "id": "wood",
+          "title": "Деревянная с поручнями",
+          "text": "Из лиственницы",
+          "line": "Лестница деревянная с поручнями",
+          "price": 6500,
+          "photos": [{ "file": "lestnica-derevo", "alt": "Деревянная лестница с поручнями у чана" }],
+          "draw": { "ladder": "wood" }
+        },
+        {
+          "id": "metal",
+          "title": "Из металлокаркаса с площадкой",
+          "line": "Лестница из металлокаркаса с площадкой",
+          "price": 15600,
+          "photos": [{ "file": "lestnica-metall", "alt": "Лестница из металлокаркаса с деревянными ступенями и площадкой" }],
+          "draw": { "ladder": "metal" }
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Допы",
+      "type": "many",
+      "options": [
+        {
+          "id": "cover",
+          "title": "Термокрышка",
+          "price": 17000,
+          "photos": [{ "file": "kryshka", "alt": "Термокрышка на чане" }],
+          "draw": { "cover": true }
+        },
+        {
+          "id": "light",
+          "title": "Подсветка",
+          "text": "LED RGB",
+          "price": 9800,
+          "photos": [{ "file": "podsvetka", "alt": "Чаша с включённой подсветкой" }],
+          "draw": { "light": true }
+        },
+        {
+          "id": "table",
+          "title": "Столик съёмный",
+          "text": "Деревянный, на опоре из нержавейки",
+          "price": 9800,
+          "photos": [{ "file": "stolik", "alt": "Гранёный столик в центре чаши" }],
+          "draw": { "table": true }
+        },
+        {
+          "id": "chimney",
+          "title": "Комплект дымохода",
+          "price": 7500,
+          "photos": [{ "file": "dymohod", "alt": "Дымоход с коленом и зонтом" }],
+          "draw": { "chimney": true }
+        }
+      ]
+    }
+  ],
+  "start": {
+    "steel": "430",
+    "base": "stove",
+    "finish": "standard",
+    "extras": ["chimney"]
+  }
+}
